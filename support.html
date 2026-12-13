@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Muboo</title>
+  <link rel="icon" type="image/png" href="assets/muboo-icon.png" />
+  <style>
+    :root { --ink:#342120; --soft:#6b514e; --coral:#d24766; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      color: var(--ink); background: linear-gradient(180deg, #f7dfd4 0%, #fff8f5 32%, #fff 100%);
+      line-height: 1.75; min-height: 100vh;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+    nav { display:flex; justify-content:space-between; align-items:center; margin-bottom:28px; flex-wrap:wrap; gap:12px; }
+    nav a { text-decoration:none; color:var(--coral); font-weight:700; font-size:15px; }
+    .lang-btn { border:1px solid #f0cfd6; background:#fff; color:var(--coral); padding:6px 14px; border-radius:999px; font-weight:600; cursor:pointer; }
+    .doc { background:rgba(255,255,255,0.88); border:1px solid #f6e4de; border-radius:26px; padding:32px 26px; box-shadow:0 12px 32px rgba(173,89,89,0.08); }
+    h1 { font-size:28px; margin-bottom:8px; }
+    h2 { font-size:17px; color:var(--coral); margin:20px 0 6px; }
+    p { font-size:15px; color:var(--soft); margin-bottom:10px; }
+    .mail-btn {
+      display:inline-block; margin-top:12px; background:linear-gradient(135deg,#f4748f,#d94c6b);
+      color:#fff; text-decoration:none; padding:12px 22px; border-radius:999px; font-weight:700;
+    }
+    [data-lang="zh"] { display:none; }
+    body.zh [data-lang="en"] { display:none; }
+    body.zh [data-lang="zh"] { display:block; }
+    span[data-lang="zh"] { display:none; }
+    body.zh span[data-lang="en"] { display:none; }
+    body.zh span[data-lang="zh"] { display:inline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="index.html">&larr; Muboo</a>
+      <button class="lang-btn" onclick="document.body.classList.toggle('zh')"><span data-lang="en">中文</span><span data-lang="zh">English</span></button>
+    </nav>
+
+    <article class="doc" data-lang="en">
+      <h1>Muboo Support</h1>
+      <p>Need help with Muboo, subscriptions, restoring purchases, or cycle records? We're happy to help.</p>
+
+      <h2>How do I restore my Muboo Pro subscription?</h2>
+      <p>Open Muboo &rarr; Profile &rarr; Muboo Pro &rarr; tap <strong>Restore Purchases</strong> at the bottom of the screen using the same Apple ID.</p>
+
+      <h2>How do I cancel or change my subscription?</h2>
+      <p>Go to iPhone <strong>Settings &rarr; Apple Account &rarr; Subscriptions &rarr; Muboo</strong> to switch plans or cancel renewal anytime.</p>
+
+      <h2>Where is my period and mood data stored?</h2>
+      <p>All records are encrypted and stored locally on your iPhone by default. You can export or delete everything anytime inside Profile &rarr; Memory Vault.</p>
+
+      <h2>Contact Support</h2>
+      <p>Email us and we typically reply within 24–48 hours:</p>
+      <a class="mail-btn" href="mailto:690094283@qq.com?subject=Muboo%20App%20Support">Email 690094283@qq.com</a>
+    </article>
+
+    <article class="doc" data-lang="zh">
+      <h1>Muboo 技术支持</h1>
+      <p>在使用 Muboo、管理订阅、恢复购买或记录经期时遇到任何问题，随时联系我们。</p>
+
+      <h2>如何恢复 Muboo Pro 订阅？</h2>
+      <p>请使用原购买的 Apple 账户登录手机，打开 Muboo &rarr;「我的」&rarr;「Muboo Pro」&rarr; 点击底部 <strong>恢复订阅</strong>。</p>
+
+      <h2>如何管理或取消自动续期？</h2>
+      <p>请前往 iPhone <strong>设置 &rarr; Apple 账户 &rarr; 订阅 &rarr; Muboo</strong> 随时更改方案或取消续期。</p>
+
+      <h2>我的经期与情绪数据存在哪里？</h2>
+      <p>默认全部加密保存在你的 iPhone 本机，你可以在「我的 &rarr; 记忆库」中随时导出或一键清除。</p>
+
+      <h2>联系客服邮箱</h2>
+      <p>我们通常会在 24–48 小时内回复你的邮件：</p>
+      <a class="mail-btn" href="mailto:690094283@qq.com?subject=Muboo%20%E6%8A%80%E6%9C%AF%E6%94%AF%E6%8C%81">发送邮件至 690094283@qq.com</a>
+    </article>
+  </div>
+  <script>
+    const q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || (!q && navigator.language.toLowerCase().startsWith('zh'))) document.body.classList.add('zh');
+  </script>
+</body>
+</html>

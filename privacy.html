@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Muboo</title>
+  <link rel="icon" type="image/png" href="assets/muboo-icon.png" />
+  <style>
+    :root { --ink:#342120; --soft:#6b514e; --coral:#d24766; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      color: var(--ink); background: linear-gradient(180deg, #f7dfd4 0%, #fff8f5 32%, #fff 100%);
+      line-height: 1.75; min-height: 100vh;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 64px; }
+    nav { display:flex; justify-content:space-between; align-items:center; margin-bottom:28px; flex-wrap:wrap; gap:12px; }
+    nav a { text-decoration:none; color:var(--coral); font-weight:700; font-size:15px; }
+    .lang-btn { border:1px solid #f0cfd6; background:#fff; color:var(--coral); padding:6px 14px; border-radius:999px; font-weight:600; cursor:pointer; }
+    .doc { background:rgba(255,255,255,0.88); border:1px solid #f6e4de; border-radius:26px; padding:32px 26px; box-shadow:0 12px 32px rgba(173,89,89,0.08); }
+    h1 { font-size:28px; margin-bottom:6px; }
+    .meta { font-size:13px; color:var(--soft); margin-bottom:22px; }
+    h2 { font-size:18px; color:var(--coral); margin:22px 0 8px; }
+    p, li { font-size:15px; color:var(--soft); margin-bottom:10px; }
+    ul { padding-left:20px; }
+    [data-lang="zh"] { display:none; }
+    body.zh [data-lang="en"] { display:none; }
+    body.zh [data-lang="zh"] { display:block; }
+    span[data-lang="zh"] { display:none; }
+    body.zh span[data-lang="en"] { display:none; }
+    body.zh span[data-lang="zh"] { display:inline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="index.html">&larr; Muboo</a>
+      <button class="lang-btn" onclick="document.body.classList.toggle('zh')"><span data-lang="en">中文</span><span data-lang="zh">English</span></button>
+    </nav>
+
+    <article class="doc" data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 13, 2026 · Developer: Xiamen Guangxu Zaodong Network Technology Co., Ltd.</p>
+
+      <h2>1. Local-First Privacy by Default</h2>
+      <p>Muboo is engineered with a strict local-first architecture. Your period logs, symptoms, emotional journals, personal memories, and imported wardrobe photos are encrypted and stored locally on your iPhone using Apple iOS Data Protection (<code>NSFileProtectionCompleteUnlessOpen</code>). We do not maintain a centralized server that silently collects or sells your menstrual or mental health records.</p>
+
+      <h2>2. Permissions We Request</h2>
+      <ul>
+        <li><strong>Microphone &amp; Speech Recognition</strong>: Used only when you press and hold the microphone button to speak with Muboo. Audio transcription prioritizes Apple on-device recognition; recording stops immediately when you release or leave the app.</li>
+        <li><strong>Photo Library</strong>: Used only via Apple's system PhotosPicker when you choose an outfit image to save locally. EXIF metadata (such as location and camera info) is stripped before local storage.</li>
+      </ul>
+
+      <h2>3. Optional Third-Party Cloud AI &amp; Explicit Consent</h2>
+      <p>Muboo works fully offline with its built-in local companion engine. If you voluntarily configure an optional third-party cloud AI chat, voice synthesis (TTS), or custom outfit image service, Muboo will display an explicit, separate consent prompt before sending any text or preferences to the provider you chose. You can revoke consent or disable cloud features at any time in Settings without losing local data. We never use your personal records for advertising or third-party tracking.</p>
+
+      <h2>4. In-App Purchases &amp; Subscriptions</h2>
+      <p>Subscriptions and credit packs are processed securely by Apple App Store (StoreKit 2) and managed via RevenueCat for entitlement synchronization and fraud prevention. RevenueCat receives anonymous app user identifiers and Apple purchase receipts strictly to verify active Muboo Pro access and credit grants — never your cycle logs, diary entries, or chat transcripts.</p>
+
+      <h2>5. Your Control &amp; Data Deletion</h2>
+      <p>You can inspect, edit, export, or permanently erase individual memories or wipe all local app data at any time directly inside Muboo's Settings / Memory Vault. Uninstalling the app removes all local records stored in the app sandbox.</p>
+
+      <h2>6. Medical Disclaimer</h2>
+      <p>Muboo is for personal wellness journaling and emotional companionship only. It is not a medical device and must not be used for medical diagnosis, clinical treatment, or contraception.</p>
+
+      <h2>7. Contact Us</h2>
+      <p>If you have any privacy questions or data requests, email us at <a href="mailto:690094283@qq.com">690094283@qq.com</a>.</p>
+    </article>
+
+    <article class="doc" data-lang="zh">
+      <h1>隐私政策</h1>
+      <p class="meta">生效日期：2026 年 12 月 13 日 · 开发者：厦门光序躁动网络科技有限公司</p>
+
+      <h2>一、默认本机加密存储（隐私优先）</h2>
+      <p>Muboo 采用严格的本机优先架构。你的经期记录、流量体感、情绪日记、私人记忆与相册导入的装扮图片默认仅加密保存在你的 iPhone 本机沙盒中（采用 Apple iOS 文件级加密保护）。我们不会在后台静默上传、出售或向广告商共享你的生理期或情绪健康记录。</p>
+
+      <h2>二、系统权限说明</h2>
+      <ul>
+        <li><strong>麦克风与语音识别权限</strong>：仅在你按住话筒按钮与 Muboo 说话时启用，优先走设备端离线识别；松手或切回后台时立即停止录音。</li>
+        <li><strong>相册选择</strong>：仅在你主动添加本地装扮图片时通过苹果系统安全选择器（PhotosPicker）读取你选中的单张图片，并在本机自动剥离定位与拍摄设备等 EXIF 信息。</li>
+      </ul>
+
+      <h2>三、可选第三方云端 AI 与明示同意</h2>
+      <p>Muboo 内置本地陪伴引擎，不配置云端也可完整使用全部核心记录与陪伴功能。仅当你主动配置并开启第三方云端大模型聊天、语音合成或 AI 定制新衣时，Muboo 会在首次发送前弹出独立、清晰、可随时撤回的明示同意说明，列明发送范围与你指定的服务商。关闭或撤回云端授权不影响本机全部数据。</p>
+
+      <h2>四、应用内购买与订阅</h2>
+      <p>Muboo Pro 订阅与额外积分加油包均由 Apple App Store（StoreKit 2）安全收款，并配合 RevenueCat 完成跨设备权益校验与防重入账。RevenueCat 仅处理匿名应用标识与苹果交易凭证，绝不会接触你的经期日志、情绪记录或聊天原文。</p>
+
+      <h2>五、你的数据控制权</h2>
+      <p>你可以随时在 Muboo 的「记忆库 / 设置」中查看、修改、导出或一键彻底清除全部本机档案；卸载应用也会同步清除本机沙盒数据。</p>
+
+      <h2>六、健康免责声明</h2>
+      <p>Muboo 仅用于日常生理期自我记录与情绪陪伴舒缓，不构成专业医疗建议、诊断、治疗或避孕依据；如出现严重不适请及时就医。</p>
+
+      <h2>七、联系我们</h2>
+      <p>如有任何隐私疑问或反馈，请联系邮箱：<a href="mailto:690094283@qq.com">690094283@qq.com</a>。</p>
+    </article>
+  </div>
+  <script>
+    const q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || (!q && navigator.language.toLowerCase().startsWith('zh'))) document.body.classList.add('zh');
+  </script>
+</body>
+</html>
